@@ -134,6 +134,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0540-single-element-in-a-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdixMeena/Aditya_DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/AdixMeena/Aditya_DSA/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/AdixMeena/Aditya_DSA/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/AdixMeena/Aditya_DSA/tree/master/0877-stone-game) |
 | [1260-shift-2d-grid](https://github.com/AdixMeena/Aditya_DSA/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/AdixMeena/Aditya_DSA/tree/master/1288-remove-covered-intervals) |
@@ -186,6 +187,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdixMeena/Aditya_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/AdixMeena/Aditya_DSA/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/AdixMeena/Aditya_DSA/tree/master/0875-koko-eating-bananas) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/AdixMeena/Aditya_DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/AdixMeena/Aditya_DSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/AdixMeena/Aditya_DSA/tree/master/3501-maximize-active-section-with-trade-ii) |
