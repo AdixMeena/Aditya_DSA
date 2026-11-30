@@ -137,6 +137,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0875-koko-eating-bananas](https://github.com/AdixMeena/Aditya_DSA/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/AdixMeena/Aditya_DSA/tree/master/0877-stone-game) |
 | [1260-shift-2d-grid](https://github.com/AdixMeena/Aditya_DSA/tree/master/1260-shift-2d-grid) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AdixMeena/Aditya_DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1288-remove-covered-intervals](https://github.com/AdixMeena/Aditya_DSA/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/AdixMeena/Aditya_DSA/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/1331-rank-transform-of-an-array) |
@@ -189,6 +190,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0540-single-element-in-a-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/AdixMeena/Aditya_DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/AdixMeena/Aditya_DSA/tree/master/0875-koko-eating-bananas) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AdixMeena/Aditya_DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AdixMeena/Aditya_DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/AdixMeena/Aditya_DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/AdixMeena/Aditya_DSA/tree/master/3312-sorted-gcd-pair-queries) |
