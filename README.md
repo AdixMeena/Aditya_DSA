@@ -130,6 +130,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdixMeena/Aditya_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/AdixMeena/Aditya_DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AdixMeena/Aditya_DSA/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/AdixMeena/Aditya_DSA/tree/master/0486-predict-the-winner) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdixMeena/Aditya_DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -188,6 +189,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AdixMeena/Aditya_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdixMeena/Aditya_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/AdixMeena/Aditya_DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/AdixMeena/Aditya_DSA/tree/master/0875-koko-eating-bananas) |
@@ -249,6 +251,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0217-contains-duplicate](https://github.com/AdixMeena/Aditya_DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AdixMeena/Aditya_DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/AdixMeena/Aditya_DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdixMeena/Aditya_DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/AdixMeena/Aditya_DSA/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/1331-rank-transform-of-an-array) |
@@ -272,6 +275,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/AdixMeena/Aditya_DSA/tree/master/0292-nim-game) |
 | [0371-sum-of-two-integers](https://github.com/AdixMeena/Aditya_DSA/tree/master/0371-sum-of-two-integers) |
 | [0486-predict-the-winner](https://github.com/AdixMeena/Aditya_DSA/tree/master/0486-predict-the-winner) |
@@ -330,6 +334,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0217-contains-duplicate](https://github.com/AdixMeena/Aditya_DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AdixMeena/Aditya_DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/AdixMeena/Aditya_DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0268-missing-number) |
 | [1331-rank-transform-of-an-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1386-cinema-seat-allocation](https://github.com/AdixMeena/Aditya_DSA/tree/master/1386-cinema-seat-allocation) |
@@ -498,6 +503,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 |  |
 | ------- |
 | [0136-single-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/AdixMeena/Aditya_DSA/tree/master/0371-sum-of-two-integers) |
 | [1386-cinema-seat-allocation](https://github.com/AdixMeena/Aditya_DSA/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/AdixMeena/Aditya_DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
