@@ -125,6 +125,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 | [0075-sort-colors](https://github.com/AdixMeena/Aditya_DSA/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AdixMeena/Aditya_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/AdixMeena/Aditya_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AdixMeena/Aditya_DSA/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AdixMeena/Aditya_DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdixMeena/Aditya_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -331,6 +332,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AdixMeena/Aditya_DSA/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/AdixMeena/Aditya_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AdixMeena/Aditya_DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AdixMeena/Aditya_DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/AdixMeena/Aditya_DSA/tree/master/0242-valid-anagram) |
@@ -355,6 +357,7 @@ Goal: Solve at least one DSA problem per day and log the topic + notes.
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/AdixMeena/Aditya_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [2685-count-the-number-of-complete-components](https://github.com/AdixMeena/Aditya_DSA/tree/master/2685-count-the-number-of-complete-components) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/AdixMeena/Aditya_DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/AdixMeena/Aditya_DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
